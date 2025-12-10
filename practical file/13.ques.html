@@ -1,0 +1,65 @@
+Experiment 10 
+Aim: Use CSS to apply text formatting, background colors, borders, padding, and margins to different webpage elements. 
+ 
+Program: <!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <title>CSS Formatting Example</title> 
+  <style>     body {       font-family: Arial, sans-serif;       background-color: #f4f4f4; 
+      margin: 0; 
+      padding: 0; 
+    } 
+ 
+    header { 
+      background-color: #333; 
+      color: white;       text-align: center;       padding: 20px; 
+      margin-bottom: 20px; 
+    } 
+ 
+    h1 {       text-transform: uppercase; 
+      letter-spacing: 2px; 
+    } 
+ 
+    section { 
+      background-color: white;       width: 70%;       margin: 20px auto;       padding: 20px;       border: 2px solid #444; 
+      border-radius: 10px; 
+    } 
+ 
+    h2 {       color: #0066cc;       margin-bottom: 10px; 
+      text-decoration: underline; 
+    } 
+     p { 
+      font-size: 16px; 
+      line-height: 1.6;       margin-bottom: 15px;       text-align: justify; 
+    } 
+ 
+    .highlight {       background-color: #fffae6;       border-left: 5px solid #ff9900;       padding: 10px;       margin: 15px 0;       font-style: italic; 
+    } 
+ 
+    footer { 
+      background-color: #333; 
+      color: white;       text-align: center;       padding: 10px; 
+      margin-top: 20px; 
+    } 
+  </style> 
+</head> 
+<body> 
+  <header> 
+    <h1>CSS Styling Demo</h1> 
+    <p>Text Formatting • Backgrounds • Borders • Padding • Margins</p>   </header> 
+ 
+  <section> 
+    <h2>Text Formatting</h2> 
+    <p>This paragraph shows <b>bold text</b>, <i>italic text</i>,  
+       <u>underlined text</u>, and <span style="color:red;">colored text</span>.</p> 
+ 
+    <h2>Background, Border, Padding, Margin</h2> 
+    <p class="highlight">This block has a <b>background color</b>,  
+       a <b>border</b>, some <b>padding</b> inside, and <b>margins</b> outside.</p>   </section> 
+ 
+  <footer> 
+    <p>&copy; 2025 Practical File Demo</p> 
+  </footer> 
+</body> 
+</html> 

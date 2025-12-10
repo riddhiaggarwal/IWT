@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            background-color:aquamarine;
+            height: 70px;
+            width:50px;
+            border-radius:50%;
+            animation-name:ball;
+            animation-duration:10s;
+            position:relative;
+            animation-iteration-count:infinite;
+        }
+        @keyframes ball
+        {
+        0%{transform:rotate(0deg) scale(1); top:0px ;left:0px;}
+        25%{transform:rotate(90deg) scale(1); top:100px ;left:50px;}
+        50%{translate:rotate(180deg) scale(0.8); top:0px ;left:100px;}
+        65%{translate:rotate(270deg) scale(0.6);top:100px ;left:150px;}
+        68%{translate:rotate(360deg) scale(0.4);top:0px ;left:200px;}
+        78%{transform:rotate(0deg) scale(1); top:0px ;left:0px;}
+        80%{transform:rotate(90deg) scale(1); top:100px ;left:50px;}
+        85%{translate:rotate(180deg) scale(0.8); top:0px ;left:100px;}
+        87%{translate:rotate(270deg) scale(0.6);top:100px ;left:150px;}
+        100%{translate:rotate(360deg) scale(0.4);top:0px ;left:200px;}
+        }
+
+            
+
+    </style>
+</head>
+<body>
+    <div></div>
+</body>
+</html>

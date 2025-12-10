@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Solar System</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to bottom, #001219, #001d33);
+    color: white;
+}
+h1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #ffdd00;
+}
+
+.card-container {
+    margin:40px 100px;
+    display:grid;
+    /* grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); */
+    grid-template-columns:repeat(5,1fr);
+    width:90%;
+    gap: 35px;
+}
+
+.card {
+    background: #00293d;
+    /* height:40px; */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #00c8ff50;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #ffdd0050;
+}
+
+.card h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.card p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+
+body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial;
+        background: radial-gradient(circle, #0a0a22, #000);
+        color: white;
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+   
+
+    /* HEADING ANIMATION */
+   
+    @keyframes glow {
+        from { text-shadow: 0 0 10px #4dd2ff; }
+        to   { text-shadow: 0 0 25px #00aaff; }
+    }
+
+    /* PLANETS SECTION */
+    .planets {
+        margin-top: 60px;
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+        flex-wrap: wrap;
+    }
+
+    .planet {
+        
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        position: relative;
+        transition: 0.4s;
+        cursor: pointer;
+    }
+
+    /* Tooltip for planet names */
+    .planet span {
+        
+        position: absolute;
+        bottom: -30px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: rgba(255,255,255,0.15);
+        padding: 4px 10px;
+        border-radius: 6px;
+        font-size: 14px;
+        opacity: 0;
+        transition: 0.4s;
+    }
+
+    .planet:hover span {
+        opacity: 1;
+        transform: translateX(-50%) translateY(-5px);
+    }
+
+    /* Hover animation effect */
+    .planet:hover {
+        transform: scale(1.2);
+        box-shadow: 0 0 20px white;
+    }
+
+    /* Planet colors */
+    #sun { background: radial-gradient(circle, yellow, orange); }
+    #mercury { background: gray; }
+    #venus { background: #d6a265; }
+    #earth { background: #1e90ff; }
+    #mars { background: #c1440e; }
+    #jupiter { background: #f4d19b; }
+    #saturn { background: #f5e0a1; }
+    #uranus { background: #7fffd4; }
+    #neptune { background: #4169e1; }
+</style>
+</head>
+<body>
+
+<h1>🌞 About the Solar System</h1>
+<!-- PLANET ICONS WITH HOVER NAME -->
+<div class="planets">
+    <div class="planet" id="sun"><span>Sun</span></div>
+    <div class="planet" id="mercury"><span>Mercury</span></div>
+    <div class="planet" id="venus"><span>Venus</span></div>
+    <div class="planet" id="earth"><span>Earth</span></div>
+    <div class="planet" id="mars"><span>Mars</span></div>
+    <div class="planet" id="jupiter"><span>Jupiter</span></div>
+    <div class="planet" id="saturn"><span>Saturn</span></div>
+    <div class="planet" id="uranus"><span>Uranus</span></div>
+    <div class="planet" id="neptune"><span>Neptune</span></div>
+</div><br><br><br><br>
+
+<div class="card-container">
+
+<div class="card">
+    <h2>☀ Sun</h2>
+    <p>The Sun is the center of our solar system and provides energy to all planets, driving climate and weather patterns. It makes up 99.86% of the total mass of the solar system.
+The Sun is a giant ball of hot plasma powered by nuclear fusion.Its energy takes 8 minutes to reach Earth.</p>
+</div>
+
+<div class="card">
+    <h2>☿ Mercury</h2>
+    <p>Mercury is the smallest and closest planet to the Sun. It has extreme temperatures and a very thin atmosphere .Mercury has no moons and no rings.
+A day on Mercury is longer than its year.Its surface is covered with craters like the Moon.</p>
+</div>
+
+<div class="card">
+    <h2>♀ Venus</h2>
+    <p>Venus is the hottest planet, with thick clouds of sulfuric acid and a strong greenhouse effect trapping heat.Venus rotates backwards, opposite most planets.
+
+It has volcanoes and thick clouds of carbon dioxide.
+
+Venus is often called Earth’s “twin planet” due to size similarity.</p>
+</div>
+
+<div class="card">
+    <h2>🌍 Earth</h2>
+    <p>Earth is the only known planet that supports life, with abundant water, a protective atmosphere, and diverse ecosystems.Earth has one natural satellite, the Moon.
+
+71% of Earth's surface is covered with water.
+
+It has a strong magnetic field protecting it from solar radiation.</p>
+</div>
+
+<div class="card">
+    <h2>♂ Mars</h2>
+    <p>Mars is the Red Planet due to iron-rich soil. It has the tallest volcano and deepest canyon in the solar system.Mars has two small moons: Phobos and Deimos.
+
+Scientists believe Mars once had liquid water.
+
+Dust storms on Mars can cover the entire planet.</p>
+</div>
+
+<div class="card">
+    <h2>♃ Jupiter</h2>
+    <p>Jupiter is the largest planet. It has a strong magnetic field, dozens of moons, and the famous Great Red Spot storm.Jupiter has the Great Red Spot, a giant storm lasting centuries.
+
+It has more than 90 moons, including Ganymede, the largest moon in the solar system.
+
+Jupiter is made mostly of hydrogen and helium.</p>
+</div>
+
+<div class="card">
+    <h2>♄ Saturn</h2>
+    <p>Saturn is famous for its beautiful ring system made of ice and rock. It has over 80 moons and is a gas giant.Saturn’s rings are made of ice, dust, and rock particles.
+
+It is the second-largest planet.
+
+Saturn is so light it could float in water (if a big enough ocean existed!).</p>
+</div>
+
+<div class="card">
+    <h2>⛢ Uranus</h2>
+    <p>Uranus is an ice giant with a unique tilt, causing extreme seasons. Its methane-rich atmosphere gives it a blue-green color.Uranus rotates on its side, almost 98° tilted.
+
+It has a faint ring system and 27 moons.
+
+Its blue-green color is due to methane gas.</p>
+</div>
+
+<div class="card">
+    <h2>♆ Neptune</h2>
+    <p>Neptune is an ice giant known for strong winds and storms, appearing deep blue due to methane in its atmosphere.Neptune has the fastest winds in the solar system.
+
+It appears deep blue because of methane and atmospheric particles.
+
+It has a giant storm called the Great Dark Spot.</p>
+</div>
+
+</div>
+<p style="font-size:18px; max-width:750px; margin:auto;">
+    Explore the wonders of space! Learn about planets, view solar animations,
+    and discover amazing facts about our cosmic neighbourhood.
+</p>
+
+
+
+</body>
+</html>
+

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced Solar System Project</title>
+
+<style>
+    body{
+        margin:0;
+        background:#000;
+        overflow-x:hidden;
+        font-family:Arial;
+        color:white;
+        text-align:center;
+    }
+
+    /* ⭐ Stars background */
+    body::before{
+        content:"";
+        position:fixed;
+        top:0; left:0;
+        width:100%; height:100%;
+        background:url('https://i.imgur.com/7fF0hXr.png');
+        opacity:0.4;
+        z-index:-1;
+    }
+
+    h1{ margin-top:20px; }
+
+    /* Solar system container */
+    .solar-system{
+        position:relative;
+        width:800px;
+        height:800px;
+        margin:50px auto;
+    }
+
+    /* Sun */
+    .sun{
+        width:120px;
+        height:120px;
+        background:yellow;
+        border-radius:50%;
+        position:absolute;
+        top:50%; left:50%;
+        transform:translate(-50%, -50%);
+        box-shadow:0 0 40px yellow;
+    }
+
+    /* Orbit styling */
+    .orbit{
+        position:absolute;
+        top:50%; left:50%;
+        border:1px dashed rgba(255,255,255,0.25);
+        border-radius:50%;
+        transform:translate(-50%, -50%);
+        animation: spin linear infinite;
+    }
+
+    @keyframes spin{
+        from{ transform:translate(-50%, -50%) rotate(0deg); }
+        to{ transform:translate(-50%, -50%) rotate(360deg); }
+    }
+
+    /* Planet style */
+    .planet{
+        border-radius:50%;
+        position:absolute;
+        top:50%;
+        left:0%;
+        transform:translate(-50%, -50%);
+        cursor:pointer;
+    }
+
+    /* Planet Names */
+    .label{
+        font-size:12px;
+        margin-top:25px;
+        text-align:center;
+    }
+
+    /* Info Box */
+    #infoBox{
+        width:350px;
+        padding:20px;
+        background:rgba(0,0,0,0.7);
+        border:1px solid #555;
+        border-radius:10px;
+        position:fixed;
+        right:20px;
+        top:20px;
+        display:none;
+        text-align:left;
+    }
+
+    #closeBtn{
+        float:right;
+        cursor:pointer;
+        color:red;
+        font-weight:bold;
+    }
+
+    /* Orbit sizes + rotation speeds + planet colors */
+    .orbit1{ width:160px; height:160px; animation-duration:3s; }
+    .mercury{ width:15px; height:15px; background:#bbb; }
+
+    .orbit2{ width:230px; height:230px; animation-duration:5s; }
+    .venus{ width:22px; height:22px; background:#d4a15e; }
+
+    .orbit3{ width:300px; height:300px; animation-duration:7s; }
+    .earth{ width:24px; height:24px; background:#4da6ff; }
+
+    .orbit4{ width:370px; height:370px; animation-duration:9s; }
+    .mars{ width:20px; height:20px; background:#ff5533; }
+
+    .orbit5{ width:450px; height:450px; animation-duration:12s; }
+    .jupiter{ width:40px; height:40px; background:#d9b77a; }
+
+    .orbit6{ width:540px; height:540px; animation-duration:15s; }
+    .saturn{
+        width:36px; height:36px;
+        background:#e8d38d;
+        border-radius:50%;
+    }
+
+    .orbit7{ width:620px; height:620px; animation-duration:18s; }
+    .uranus{ width:28px; height:28px; background:#7be8e5; }
+
+    .orbit8{ width:700px; height:700px; animation-duration:22s; }
+    .neptune{ width:28px; height:28px; background:#497bff; }
+
+</style>
+</head>
+<body>
+
+<h1>🌍 Solar System – Animated Interactive Model</h1>
+
+<!-- INFO BOX -->
+<div id="infoBox">
+    <span id="closeBtn">X</span>
+    <h2 id="planetName">Planet</h2>
+    <p id="planetInfo">Information...</p>
+</div>
+
+<div class="solar-system">
+
+    <div class="sun"></div>
+
+    <!-- Mercury -->
+    <div class="orbit orbit1">
+        <div class="planet mercury" onclick="showInfo('Mercury')"></div>
+    </div>
+
+    <!-- Venus -->
+    <div class="orbit orbit2">
+        <div class="planet venus" onclick="showInfo('Venus')"></div>
+    </div>
+
+    <!-- Earth -->
+    <div class="orbit orbit3">
+        <div class="planet earth" onclick="showInfo('Earth')"></div>
+    </div>
+
+    <!-- Mars -->
+    <div class="orbit orbit4">
+        <div class="planet mars" onclick="showInfo('Mars')"></div>
+    </div>
+
+    <!-- Jupiter -->
+    <div class="orbit orbit5">
+        <div class="planet jupiter" onclick="showInfo('Jupiter')"></div>
+    </div>
+
+    <!-- Saturn -->
+    <div class="orbit orbit6">
+        <div class="planet saturn" onclick="showInfo('Saturn')"></div>
+    </div>
+
+    <!-- Uranus -->
+    <div class="orbit orbit7">
+        <div class="planet uranus" onclick="showInfo('Uranus')"></div>
+    </div>
+
+    <!-- Neptune -->
+    <div class="orbit orbit8">
+        <div class="planet neptune" onclick="showInfo('Neptune')"></div>
+    </div>
+
+</div>
+
+<script>
+    const planetData = {
+        Mercury: "Smallest planet and closest to the Sun.",
+        Venus: "Hottest planet due to dense CO₂ atmosphere.",
+        Earth: "Our home planet, only known planet with life.",
+        Mars: "Red planet, possible past water flow.",
+        Jupiter: "Largest planet, famous Great Red Spot.",
+        Saturn: "Has beautiful rings made of ice and rock.",
+        Uranus: "Rotates on its side, very cold.",
+        Neptune: "Farthest planet, strong winds and storms."
+    };
+
+    function showInfo(planet){
+        document.getElementById('planetName').innerText = planet;
+        document.getElementById('planetInfo').innerText = planetData[planet];
+        document.getElementById('infoBox').style.display = 'block';
+    }
+
+    document.getElementById('closeBtn').onclick = function(){
+        document.getElementById('infoBox').style.display = "none";
+    }
+</script>
+
+</body>
+</html>

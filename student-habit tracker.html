@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color:rgb(158, 158, 174);
+        }
+    </style>
+    <style>
+body {
+font-family: Arial, sans-serif;
+background-color: #e8f1ff;
+margin: 0;
+padding: 0;
+}
+header {
+background-color: #3f51b5;
+color: white;
+text-align: center;
+padding: 15px;
+}
+.container {
+width: 80%;
+max-width: 900px;
+background: white;
+padding: 20px;
+border-radius: 10px;
+margin: 20px auto;
+box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+h2 {
+text-align: center;
+color: #333;
+}
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 20px;
+}
+th, td {
+border: 1px solid #bbb;
+padding: 10px;
+text-align: center;
+}
+th {
+background-color: #3f51b5;
+color: white;
+}
+.btn {
+background-color: #3f51b5;
+color: white;
+padding: 8px 12px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+margin-top: 15px;
+display: block;
+}
+.btn:hover {
+background-color: #2f3e9e;
+}
+#progress {
+margin-top: 20px;
+font-size: 18px;
+font-weight: bold;
+text-align: center;
+color: #333;
+}
+</style>
+</head>
+<body>
+    <nav>
+        <a href="logging.html" style="font-size:30px;">SIGN IN </a>
+    </nav>
+    <header>
+<h1>Student Habit Tracker</h1>
+</header>
+
+
+<div class="container">
+<h2>Track Your Daily Habits</h2>
+<table>
+<tr>
+<th>Habit</th>
+<th>Completed ✔</th>
+</tr>
+<tr>
+<td>Study for 2 hours</td>
+<td><input type="checkbox" class="habit"></td>
+</tr>
+<tr>
+<td>Do Homework</td>
+<td><input type="checkbox" class="habit"></td>
+</tr>
+<tr>
+<td>Read a Book</td>
+<td><input type="checkbox" class="habit"></td>
+</tr>
+<tr>
+<td>Morning Exercise</td>
+<td><input type="checkbox" class="habit"></td>
+</tr>
+<tr>
+<td>Clean Room</td>
+<td><input type="checkbox" class="habit"></td>
+</tr>
+</table>
+<button class="btn" onclick="calculateProgress()">Check Progress</button>
+<p id="progress">Progress: 0%</p>
+</div>
+
+
+
+</body>
+</html>

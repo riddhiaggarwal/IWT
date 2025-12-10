@@ -1,0 +1,11 @@
+CSS 
+/* External CSS file */ 
+ 
+/* Element selector */ h2 {   color: gray; 
+} 
+ 
+/* Class selector */ .class-style {   color: teal; 
+} 
+ 
+/* ID selector */ #id-style {   color: brown; 
+} 

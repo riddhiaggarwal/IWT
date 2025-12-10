@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .con{
+            background-color:aquamarine;
+            margin:20px;
+            display:flex;
+            /*  display:inline-flex; for horizontal */
+           /* display:inline-block;    for vertical
+            flex-direction:row;
+            justify-content:flex-start;
+            justify-content:flex-end;
+            justify-content:space-evenly; */
+            flex-flow:row-reverse wrap;
+            /* flex-grow :1;
+            flex-shrink:1;
+            flex-basis:100px; */
+
+        }
+        .child{
+            background-color:red;
+            margin:10px;
+            padding: 23px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="con">
+        <div class="child" style="flex-grow: 2;">child2</div>
+        <div class="child" style="flex-shrink:inherit">child1</div>
+        <div class="child" style="flex-shrink:8;">child3</div>
+        <div class="child">child4</div>
+        <div class="child">child5</div>
+        <div class="child">child6</div>
+        <div class="child">child7</div>
+ <div class="child">child7</div>
+  <div class="child">child7</div> <div class="child">child7</div>
+   <div class="child">child7</div>
+    <div class="child">child7</div>
+     <div class="child">child7</div>
+      <div class="child">child7</div>
+    </div>
+</body>
+</html>

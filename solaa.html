@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solar System Home</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial;
+        background: radial-gradient(circle, #0a0a22, #000);
+        color: white;
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+   
+
+    /* HEADING ANIMATION */
+   
+    @keyframes glow {
+        from { text-shadow: 0 0 10px #4dd2ff; }
+        to   { text-shadow: 0 0 25px #00aaff; }
+    }
+
+    /* PLANETS SECTION */
+    .planets {
+        margin-top: 60px;
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+        flex-wrap: wrap;
+    }
+
+    .planet {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        position: relative;
+        transition: 0.4s;
+        cursor: pointer;
+    }
+
+    /* Tooltip for planet names */
+    .planet span {
+        position: absolute;
+        bottom: -30px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: rgba(255,255,255,0.15);
+        padding: 4px 10px;
+        border-radius: 6px;
+        font-size: 14px;
+        opacity: 0;
+        transition: 0.4s;
+    }
+
+    .planet:hover span {
+        opacity: 1;
+        transform: translateX(-50%) translateY(-5px);
+    }
+
+    /* Hover animation effect */
+    .planet:hover {
+        transform: scale(1.2);
+        box-shadow: 0 0 20px white;
+    }
+
+    /* Planet colors */
+    #sun { background: radial-gradient(circle, yellow, orange); }
+    #mercury { background: gray; }
+    #venus { background: #d6a265; }
+    #earth { background: #1e90ff; }
+    #mars { background: #c1440e; }
+
+</style>
+</head>
+<body>
+
+
+
+
+<p style="font-size:18px; max-width:750px; margin:auto;">
+    Explore the wonders of space! Learn about planets, view solar animations,
+    and discover amazing facts about our cosmic neighbourhood.
+</p>
+
+<!-- PLANET ICONS WITH HOVER NAME -->
+<div class="planets">
+    <div class="planet" id="sun"><span>Sun</span></div>
+    <div class="planet" id="mercury"><span>Mercury</span></div>
+    <div class="planet" id="venus"><span>Venus</span></div>
+    <div class="planet" id="earth"><span>Earth</span></div>
+    <div class="planet" id="mars"><span>Mars</span></div>
+</div>
+
+</body>
+</html>
